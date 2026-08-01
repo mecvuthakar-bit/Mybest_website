@@ -1,0 +1,17 @@
+{
+  "name": "girlfriend-day-vercel-ready",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "npm --workspace frontend run build",
+    "start": "npm --workspace backend run start"
+  }
+}
